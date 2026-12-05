@@ -102,14 +102,15 @@ overflow-y: auto;}
 </header>
 
 
+<ul class="topnav">
 
-<ul>
-    <li><a href="index.html">Home</a></li>
+    <li>
+        <a href="#" onclick="loadContent('Home'); return false;">Home</a>
+    </li>
 
     <li>
         <a href="#" onclick="loadContent('VisualArts'); return false;">Term 1</a>
     </li>
-    
 
     <li class="dropdown">
         <a href="javascript:void(0)" class="dropbtn">Term 2</a>
@@ -135,9 +136,17 @@ overflow-y: auto;}
     <li>
         <a href="#" onclick="loadContent('ComingSoon'); return false;">Term 3</a>
     </li>
-    
-    <li><a href="https://www.facebook.com/share/1CJRLJB9sC/">About</a></li>
+
+    <li>
+        <a href="https://www.facebook.com/share/1CJRLJB9sC/">About</a>
+    </li>
+
 </ul>
+    
+
+
+
+        
 
 <div class="container">
 <nav class="sidebar">
@@ -229,21 +238,8 @@ Pragmatism
 Rationalism
 Utilitarianism
 Empiricism</p>`;
-}
-                            else if (page === 'VisualArts') {
-    content.innerHTML = `
-    <h2>VISUAL ARTS</h2>
-    <p>Welcome to Term 1! Explore our Visual Arts activities and learning materials here.</p>
-    `;
-}
-
-else if (page === 'ComingSoon') {
-    content.innerHTML = `
-    <h2>COMING SOON</h2>
-    <p>Stay tuned! New activities and learning materials will be available soon.</p>
-    `;
-}
-}
+                           }                           }
+                           }
 </script>
 
 
