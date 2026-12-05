@@ -163,20 +163,6 @@ School for talented students.<br><br>10-Halcon</p>
 
 <script>
 function loadContent(page) {const content = document.getElementById('content');
-
-else if (page === 'VisualArts') {
-    content.innerHTML = `
-    <h2>VISUAL ARTS</h2>
-    <p>Welcome to Term 1! Explore our Visual Arts.</p>
-    `;
-}
-
-else if (page === 'ComingSoon') {
-    content.innerHTML = `
-    <h2>COMING SOON</h2>
-    <p>Stay tuned!.</p>
-    `;
-}
                             
 if(page === 'Mission') {
 content.innerHTML = 
@@ -241,6 +227,19 @@ Pragmatism
 Rationalism
 Utilitarianism
 Empiricism</p>`;
+}
+                            else if (page === 'VisualArts') {
+    content.innerHTML = `
+    <h2>VISUAL ARTS</h2>
+    <p>Welcome to Term 1! Explore our Visual Arts activities and learning materials here.</p>
+    `;
+}
+
+else if (page === 'ComingSoon') {
+    content.innerHTML = `
+    <h2>COMING SOON</h2>
+    <p>Stay tuned! New activities and learning materials will be available soon.</p>
+    `;
 }
 }
 </script>
